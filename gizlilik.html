@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>İlmek: Gizlilik</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#35201a">
+<!-- İlmek gizlilik sayfası. Oyunun içinde ve https://harunaras.github.io/ilmek/gizlilik.html adresinde aynı dosya kullanılır; biri değişirse öbürü de güncellenir.
+     Dil adresin sonundan gelir (gizlilik.html#de), yoksa tarayıcının dili seçilir. -->
+<style>
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-display:swap;src:url(fonts/alegreya-sans-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-display:swap;src:url(fonts/alegreya-sans-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alegreya Sans';font-weight:700;font-display:swap;src:url(fonts/alegreya-sans-700-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya Sans';font-weight:700;font-display:swap;src:url(fonts/alegreya-sans-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Handjet';font-weight:400 600;font-display:swap;src:url(fonts/handjet-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Handjet';font-weight:400 600;font-display:swap;src:url(fonts/handjet-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{background:#35201a;-webkit-text-size-adjust:100%}
+body{font:400 19px/1.55 'Alegreya Sans',system-ui,sans-serif;color:#efe2c6;padding-bottom:max(48px,env(safe-area-inset-bottom))}
+.bant{height:42px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 7' shape-rendering='crispEdges'%3E%3Cpath fill='%2335201a' d='M0 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M1 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M2 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M3 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M4 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M5 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M6 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M7 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M8 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M9 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M10 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M11 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M12 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M13 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M14 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M15 0h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M0 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M1 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M2 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M3 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M4 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M5 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M6 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M7 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M8 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M9 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M10 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M11 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M12 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M13 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M14 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M15 1h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M0 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M1 2h1v1h-1z'/%3E%3Cpath fill='%2323417c' d='M2 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M3 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M4 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M5 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M6 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M7 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M8 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M9 2h1v1h-1z'/%3E%3Cpath fill='%2323417c' d='M10 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M11 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M12 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M13 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M14 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M15 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M0 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M1 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M2 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M3 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M4 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M5 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M6 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M7 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M8 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M9 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M10 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M11 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M12 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M13 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M14 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M15 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M0 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M1 4h1v1h-1z'/%3E%3Cpath fill='%2323417c' d='M2 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M3 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M4 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M5 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M6 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M7 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M8 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M9 4h1v1h-1z'/%3E%3Cpath fill='%2323417c' d='M10 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M11 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M12 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M13 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M14 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M15 4h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M0 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M1 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M2 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M3 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M4 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M5 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M6 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M7 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M8 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M9 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M10 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M11 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M12 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M13 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M14 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M15 5h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M0 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M1 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M2 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M3 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M4 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M5 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M6 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M7 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M8 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M9 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M10 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M11 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M12 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M13 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M14 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M15 6h1v1h-1z'/%3E%3C/svg%3E") 50% 0/96px 42px repeat-x;image-rendering:pixelated}
+.ust{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:44rem;margin:0 auto;padding:20px 24px 0}
+.ust b{font:600 26px/1 'Handjet','Alegreya Sans',system-ui,sans-serif;letter-spacing:.02em}
+select{font:700 17px 'Alegreya Sans',system-ui,sans-serif;min-height:44px;padding:0 12px;color:#efe2c6;background:#4b3027;border:0;border-radius:0}
+select:focus-visible,a:focus-visible{outline:3px solid #e2a12c;outline-offset:3px}
+article{max-width:44rem;margin:0 auto;padding:8px 24px 0}
+html:not(.js) article+article{margin-top:64px}
+.js article:not(.on){display:none}
+h1{font:600 clamp(42px,11vw,60px)/1.05 'Handjet','Alegreya Sans',system-ui,sans-serif;margin:20px 0 14px;overflow-wrap:anywhere}
+h2{font-size:23px;line-height:1.25;font-weight:700;color:#ffd88a;margin:34px 0 8px;text-wrap:balance}
+p+p,ul+p,p+ul{margin-top:12px}
+ul{padding-left:22px}li+li{margin-top:6px}li::marker{content:"■  ";color:#d2584c;font-size:.6em}
+a{color:#ffd88a;text-underline-offset:3px;overflow-wrap:anywhere}
+.tarih{margin-top:34px;color:#cdbd9c}
+article:lang(ja){line-height:1.8;font-size:17px;line-break:strict}article:lang(ja) h1{font-size:clamp(34px,9vw,48px);line-height:1.2}article:lang(ja) h2{font-size:20px}
+</style>
+</head>
+<body>
+<div class="bant"></div>
+<div class="ust"><b lang="tr">İlmek</b><select id="dil" hidden></select></div>
+
+<article lang="tr">
+<h1>Gizlilik</h1>
+<p>Bu sayfa, İlmek oyununun iPhone ve iPad sürümünde hangi bilgilerin toplandığını ve ne için kullanıldığını anlatır.</p>
+<h2>Kısaca</h2>
+<ul>
+<li>Üyelik yok. Geliştiriciye senin hakkında bilgi gelmez; yalnız toplu reklam raporlarını, örneğin gösterim sayısını ve geliri görür.</li>
+<li>Oyun ücretsizdir, geliri reklamdan gelir. Reklamları Google gösterir ve bunun için aygıtından bazı bilgiler alır.</li>
+<li>İzin vermesen de oyun aynı çalışır.</li>
+</ul>
+<h2>Aygıtında kalanlar</h2>
+<p>Rekorların, son seçtiğin şehir ve dil, kaç kez uçtuğun ve reklam izni yanıtın aygıtında saklanır. Geliştiriciye gönderilmez. Uygulamayı silince bunlar da silinir.</p>
+<h2>Kilim görseli</h2>
+<p>“Kilimi paylaş” düğmesine dokununca görsel aygıtında hazırlanır ve yalnız senin seçtiğin yere gider. Görseli Fotoğraflar’a kaydetmek istersen yalnız ekleme izni istenir; oyun fotoğraflarını göremez.</p>
+<h2>Reklamlar ve Google</h2>
+<p>Reklamlar Google AdMob ile gösterilir. İlk uçuşundan sonra Google şu bilgileri alabilir:</p>
+<ul>
+<li>Aygıtının tanımlayıcıları. Apple’ın reklam tanımlayıcısı (IDFA) yalnız Apple’ın takip sorusuna izin verirsen paylaşılır.</li>
+<li>IP adresin ve ondan çıkarılan yaklaşık konumun.</li>
+<li>Gördüğün reklamlar ve onlara dokunuşların.</li>
+<li>Uygulamayı açman gibi kullanım bilgileri.</li>
+<li>Çökme, hız ve diğer tanılama bilgileri.</li>
+</ul>
+<p>Bu bilgiler reklam göstermek, aynı reklamın kaç kez çıkacağını sınırlamak, reklamları ölçmek, sahteciliği önlemek ve reklam sistemini geliştirmek için kullanılır. İzin verirsen ilgini çekebilecek reklamları seçmek için de kullanılır. Google bunları reklam ortaklarıyla paylaşabilir ve başka ülkelerde işleyebilir. Google’ın ve ortaklarının bu bilgileri en az bu sayfada anlatıldığı kadar koruması gerekir.</p>
+<p>Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullanır</a> ve <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a>.</p>
+<h2>İznini değiştirmek</h2>
+<ul>
+<li>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de reklamlardan önce bir izin formu çıkar. Yanıtlamadan reklam istenmez. Yanıtını ana menüdeki “Reklam tercihleri” düğmesinden istediğin zaman değiştirebilir ya da geri alabilirsin.</li>
+<li>Apple’ın takip iznini Ayarlar, Gizlilik ve Güvenlik, Takip bölümünden kapatabilirsin.</li>
+</ul>
+<p>İzin vermezsen yine reklam çıkabilir, ama reklam tanımlayıcın paylaşılmaz.</p>
+<h2>Saklama ve silme</h2>
+<p>Geliştiricide sana ait bir kayıt yoktur, bu yüzden silinecek bir şey de yoktur. Google’ın aldığı bilgilerin ne kadar tutulduğu ve nasıl silindiği <a href="https://policies.google.com/technologies/retention?hl=tr">Google’ın saklama sayfasında</a> yazar.</p>
+<h2>Çocuklar</h2>
+<p>Oyun 13 yaşından küçük çocuklara yönelik değildir. Reklamlar her yaşa uygun içerikle sınırlıdır.</p>
+<h2>Hakların</h2>
+<p>Yaşadığın yerin yasasına göre bilgilerini görme, düzeltme, sildirme ve kullanılmasına itiraz etme hakkın olabilir. Bunun için aşağıdaki adrese yazabilir ya da ülkendeki veri koruma kurumuna başvurabilirsin.</p>
+<h2>İletişim</h2>
+<p>Geliştirici: Harun Aras</p>
+<p>E-posta: <a href="mailto:harun@doda.org.tr">harun@doda.org.tr</a></p>
+<p>Yazarsan e-posta adresin ve mesajın yalnız sana yanıt vermek için kullanılır.</p>
+<h2>Değişiklikler</h2>
+<p>Bu sayfa değişirse yeni metin ve tarihi burada yer alır.</p>
+<p class="tarih">Son güncelleme: <time datetime="2026-12-25">25 Aralık 2026</time></p>
+</article>
+
+<article lang="en">
+<h1>Privacy</h1>
+<p>This page explains what information the iPhone and iPad version of İlmek collects and what it is used for.</p>
+<h2>In short</h2>
+<ul>
+<li>There is no account. The developer receives no information about you and sees only combined ad reports, such as the number of ads shown and what they earn.</li>
+<li>The game is free and earns money from ads. Google shows the ads and receives some information from your device to do so.</li>
+<li>The game works the same if you refuse permission.</li>
+</ul>
+<h2>What stays on your device</h2>
+<p>Your records, the last city and language you chose, how many flights you have made and your answer about ads are stored on your device. They are not sent to the developer. Deleting the app deletes them.</p>
+<h2>The kilim picture</h2>
+<p>When you tap “Share the kilim”, the picture is made on your device and goes only where you choose to send it. If you save it to Photos, the game asks only for permission to add a picture; it cannot see your photos.</p>
+<h2>Ads and Google</h2>
+<p>Ads are shown through Google AdMob. After your first flight, Google may receive:</p>
+<ul>
+<li>Identifiers of your device. Apple’s advertising identifier (IDFA) is shared only if you allow it when Apple asks about tracking.</li>
+<li>Your IP address and the approximate location derived from it.</li>
+<li>The ads you see and how you interact with them.</li>
+<li>Usage information, such as opening the app.</li>
+<li>Crash, performance and other diagnostic information.</li>
+</ul>
+<p>This information is used to show ads, to limit how often you see the same ad, to measure ads, to prevent fraud and to improve the ad system. If you allow it, it is also used to choose ads that may interest you. Google may share it with its ad partners and process it in other countries. Google and its partners must protect this information at least as well as this page describes.</p>
+<p>Details: <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+<h2>Changing your permission</h2>
+<ul>
+<li>In the European Economic Area, the United Kingdom and Switzerland, a consent form appears before any ads. No ads are requested until you answer. You can change or withdraw your answer at any time with the “Ad choices” button in the main menu.</li>
+<li>You can turn off Apple’s tracking permission in Settings, Privacy &amp; Security, Tracking.</li>
+</ul>
+<p>If you refuse, you may still see ads, but your advertising identifier is not shared.</p>
+<h2>Keeping and deleting</h2>
+<p>The developer holds no record about you, so there is nothing to delete there. <a href="https://policies.google.com/technologies/retention?hl=en">Google’s retention page</a> explains how long Google keeps the information it receives and how it is deleted.</p>
+<h2>Children</h2>
+<p>The game is not directed at children under 13. Ads are limited to content suitable for all ages.</p>
+<h2>Your rights</h2>
+<p>Depending on the law where you live, you may have the right to see, correct or delete your information and to object to its use. You can write to the address below or contact the data protection authority in your country.</p>
+<h2>Contact</h2>
+<p>Developer: Harun Aras</p>
+<p>Email: <a href="mailto:harun@doda.org.tr">harun@doda.org.tr</a></p>
+<p>If you write, your email address and message are used only to reply to you.</p>
+<h2>Changes</h2>
+<p>If this page changes, the new text and its date appear here.</p>
+<p class="tarih">Last updated: <time datetime="2026-12-25">25 December 2026</time></p>
+</article>
+
+<article lang="de">
+<h1>Datenschutz</h1>
+<p>Diese Seite erklärt, welche Daten die iPhone- und iPad-Version von İlmek erhebt und wofür sie verwendet werden.</p>
+<h2>Kurz gesagt</h2>
+<ul>
+<li>Es gibt kein Konto. Der Entwickler erhält keine Daten über dich und sieht nur zusammengefasste Werbeberichte, etwa die Zahl der Anzeigen und die Einnahmen.</li>
+<li>Das Spiel ist kostenlos und finanziert sich durch Werbung. Google zeigt die Werbung an und erhält dafür einige Daten von deinem Gerät.</li>
+<li>Das Spiel funktioniert genauso, wenn du keine Erlaubnis gibst.</li>
+</ul>
+<h2>Was auf deinem Gerät bleibt</h2>
+<p>Deine Rekorde, die zuletzt gewählte Stadt und Sprache, die Zahl deiner Flüge und deine Antwort zur Werbung werden auf deinem Gerät gespeichert. Sie werden nicht an den Entwickler gesendet. Wenn du die App löschst, werden auch sie gelöscht.</p>
+<h2>Das Kelim-Bild</h2>
+<p>Wenn du auf „Kelim teilen“ tippst, wird das Bild auf deinem Gerät erstellt und geht nur dorthin, wohin du es schickst. Wenn du es in Fotos sicherst, fragt das Spiel nur nach der Erlaubnis, ein Bild hinzuzufügen. Deine Fotos kann es nicht sehen.</p>
+<h2>Werbung und Google</h2>
+<p>Die Werbung wird über Google AdMob angezeigt. Nach deinem ersten Flug kann Google folgende Daten erhalten:</p>
+<ul>
+<li>Kennungen deines Geräts. Apples Werbe-ID (IDFA) wird nur geteilt, wenn du Apples Frage zum Tracking zustimmst.</li>
+<li>Deine IP-Adresse und den daraus abgeleiteten ungefähren Standort.</li>
+<li>Welche Werbung du siehst und wie du mit ihr interagierst.</li>
+<li>Nutzungsdaten, zum Beispiel das Öffnen der App.</li>
+<li>Absturz-, Leistungs- und andere Diagnosedaten.</li>
+</ul>
+<p>Diese Daten dienen dazu, Werbung anzuzeigen, die Häufigkeit derselben Werbung zu begrenzen, Werbung zu messen, Betrug zu verhindern und das Werbesystem zu verbessern. Wenn du es erlaubst, wird damit auch Werbung ausgewählt, die dich interessieren könnte. Google kann die Daten an Werbepartner weitergeben und in anderen Ländern verarbeiten. Google und seine Partner müssen diese Daten mindestens so gut schützen, wie es diese Seite beschreibt.</p>
+<p>Mehr dazu: <a href="https://policies.google.com/technologies/partner-sites?hl=de">Wie Google Daten aus Apps verwendet, die seine Dienste nutzen</a> und die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.</p>
+<h2>Deine Erlaubnis ändern</h2>
+<ul>
+<li>Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz erscheint vor der Werbung ein Einwilligungsformular. Vor deiner Antwort wird keine Werbung angefordert. Über die Taste „Werbeeinstellungen“ im Hauptmenü kannst du deine Antwort jederzeit ändern oder widerrufen.</li>
+<li>Apples Tracking-Erlaubnis kannst du in den Einstellungen unter Datenschutz &amp; Sicherheit, Tracking ausschalten.</li>
+</ul>
+<p>Auch ohne Erlaubnis kann Werbung erscheinen, deine Werbe-ID wird dann aber nicht geteilt.</p>
+<h2>Speichern und Löschen</h2>
+<p>Der Entwickler hat keine Daten über dich, deshalb gibt es dort nichts zu löschen. Wie lange Google die erhaltenen Daten aufbewahrt und wie sie gelöscht werden, steht auf <a href="https://policies.google.com/technologies/retention?hl=de">Googles Seite zur Datenaufbewahrung</a>.</p>
+<h2>Kinder</h2>
+<p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren. Die Werbung ist auf Inhalte beschränkt, die für jedes Alter geeignet sind.</p>
+<h2>Deine Rechte</h2>
+<p>Je nach dem Recht an deinem Wohnort kannst du Auskunft, Berichtigung oder Löschung deiner Daten verlangen und ihrer Verwendung widersprechen. Schreib dazu an die Adresse unten oder wende dich an die Datenschutzbehörde deines Landes.</p>
+<h2>Kontakt</h2>
+<p>Entwickler: Harun Aras</p>
+<p>E-Mail: <a href="mailto:harun@doda.org.tr">harun@doda.org.tr</a></p>
+<p>Wenn du schreibst, werden deine E-Mail-Adresse und deine Nachricht nur für die Antwort verwendet.</p>
+<h2>Änderungen</h2>
+<p>Wenn sich diese Seite ändert, stehen der neue Text und sein Datum hier.</p>
+<p class="tarih">Zuletzt geändert: <time datetime="2026-12-25">25. Dezember 2026</time></p>
+</article>
+
+<article lang="fr">
+<h1>Confidentialité</h1>
+<p>Cette page explique quelles informations la version iPhone et iPad d’İlmek recueille et à quoi elles servent.</p>
+<h2>En bref</h2>
+<ul>
+<li>Il n’y a pas de compte. Le développeur ne reçoit aucune information sur toi ; il voit seulement des rapports publicitaires globaux, comme le nombre d’affichages et les revenus.</li>
+<li>Le jeu est gratuit et financé par la publicité. Google affiche les publicités et reçoit pour cela certaines informations de ton appareil.</li>
+<li>Le jeu fonctionne de la même façon si tu refuses l’autorisation.</li>
+</ul>
+<h2>Ce qui reste sur ton appareil</h2>
+<p>Tes records, la dernière ville et la langue choisies, le nombre de tes vols et ta réponse sur la publicité sont conservés sur ton appareil. Ils ne sont pas envoyés au développeur. Si tu supprimes l’app, ils sont supprimés aussi.</p>
+<h2>L’image du kilim</h2>
+<p>Quand tu touches « Partager le kilim », l’image est créée sur ton appareil et ne va que là où tu choisis de l’envoyer. Si tu l’enregistres dans Photos, le jeu demande seulement l’autorisation d’ajouter une image ; il ne peut pas voir tes photos.</p>
+<h2>Publicité et Google</h2>
+<p>Les publicités sont affichées par Google AdMob. Après ton premier vol, Google peut recevoir :</p>
+<ul>
+<li>Les identifiants de ton appareil. L’identifiant publicitaire d’Apple (IDFA) n’est partagé que si tu l’autorises quand Apple pose la question du suivi.</li>
+<li>Ton adresse IP et la position approximative qui en est déduite.</li>
+<li>Les publicités que tu vois et tes interactions avec elles.</li>
+<li>Des informations d’utilisation, comme l’ouverture de l’app.</li>
+<li>Des informations de diagnostic : plantages, performances et autres.</li>
+</ul>
+<p>Ces informations servent à afficher les publicités, à limiter la répétition d’une même publicité, à mesurer les publicités, à empêcher la fraude et à améliorer le système publicitaire. Si tu l’autorises, elles servent aussi à choisir des publicités susceptibles de t’intéresser. Google peut les partager avec ses partenaires publicitaires et les traiter dans d’autres pays. Google et ses partenaires doivent protéger ces informations au moins aussi bien que le décrit cette page.</p>
+<p>En savoir plus : <a href="https://policies.google.com/technologies/partner-sites?hl=fr">Comment Google utilise les informations des apps qui font appel à ses services</a> et les <a href="https://policies.google.com/privacy?hl=fr">Règles de confidentialité de Google</a>.</p>
+<h2>Modifier ton autorisation</h2>
+<ul>
+<li>Dans l’Espace économique européen, au Royaume-Uni et en Suisse, un formulaire de consentement apparaît avant toute publicité. Aucune publicité n’est demandée avant ta réponse. Tu peux modifier ou retirer ta réponse à tout moment avec le bouton « Choix publicitaires » du menu principal.</li>
+<li>Tu peux désactiver l’autorisation de suivi d’Apple dans Réglages, Confidentialité et sécurité, Suivi.</li>
+</ul>
+<p>Si tu refuses, des publicités peuvent quand même apparaître, mais ton identifiant publicitaire n’est pas partagé.</p>
+<h2>Conservation et suppression</h2>
+<p>Le développeur ne détient aucune donnée sur toi : il n’y a donc rien à supprimer chez lui. <a href="https://policies.google.com/technologies/retention?hl=fr">La page de Google sur la conservation</a> explique combien de temps Google garde les informations reçues et comment elles sont supprimées.</p>
+<h2>Enfants</h2>
+<p>Le jeu ne s’adresse pas aux enfants de moins de 13 ans. Les publicités sont limitées à des contenus adaptés à tous les âges.</p>
+<h2>Tes droits</h2>
+<p>Selon la loi de ton lieu de résidence, tu peux avoir le droit de consulter, de corriger ou de faire supprimer tes informations et de t’opposer à leur utilisation. Écris à l’adresse ci-dessous ou contacte l’autorité de protection des données de ton pays.</p>
+<h2>Contact</h2>
+<p>Développeur : Harun Aras</p>
+<p>E-mail : <a href="mailto:harun@doda.org.tr">harun@doda.org.tr</a></p>
+<p>Si tu écris, ton adresse e-mail et ton message ne servent qu’à te répondre.</p>
+<h2>Modifications</h2>
+<p>Si cette page change, le nouveau texte et sa date figurent ici.</p>
+<p class="tarih">Dernière mise à jour : <time datetime="2026-12-25">25 décembre 2026</time></p>
+</article>
+
+<article lang="es">
+<h1>Privacidad</h1>
+<p>Esta página explica qué información recoge la versión de İlmek para iPhone y iPad y para qué se usa.</p>
+<h2>En resumen</h2>
+<ul>
+<li>No hay cuenta. El desarrollador no recibe información sobre ti; solo ve informes agregados de los anuncios, como el número de impresiones y los ingresos.</li>
+<li>El juego es gratuito y se financia con anuncios. Google muestra los anuncios y para ello recibe cierta información de tu dispositivo.</li>
+<li>El juego funciona igual si no das permiso.</li>
+</ul>
+<h2>Lo que se queda en tu dispositivo</h2>
+<p>Tus récords, la última ciudad y el idioma que elegiste, cuántas veces has volado y tu respuesta sobre los anuncios se guardan en tu dispositivo. No se envían al desarrollador. Si eliminas la app, también se eliminan.</p>
+<h2>La imagen del kilim</h2>
+<p>Cuando tocas «Compartir el kilim», la imagen se crea en tu dispositivo y solo va adonde tú la envíes. Si la guardas en Fotos, el juego solo pide permiso para añadir una imagen; no puede ver tus fotos.</p>
+<h2>Anuncios y Google</h2>
+<p>Los anuncios se muestran con Google AdMob. Después de tu primer vuelo, Google puede recibir:</p>
+<ul>
+<li>Identificadores de tu dispositivo. El identificador de publicidad de Apple (IDFA) solo se comparte si lo permites cuando Apple te pregunta por el rastreo.</li>
+<li>Tu dirección IP y la ubicación aproximada que se obtiene de ella.</li>
+<li>Los anuncios que ves y cómo interactúas con ellos.</li>
+<li>Información de uso, como la apertura de la app.</li>
+<li>Información de fallos, rendimiento y otros diagnósticos.</li>
+</ul>
+<p>Esta información se usa para mostrar anuncios, limitar cuántas veces ves el mismo, medir los anuncios, evitar el fraude y mejorar el sistema de anuncios. Si lo permites, también se usa para elegir anuncios que te puedan interesar. Google puede compartirla con sus socios publicitarios y tratarla en otros países. Google y sus socios deben proteger esta información al menos tan bien como describe esta página.</p>
+<p>Más información: <a href="https://policies.google.com/technologies/partner-sites?hl=es">Cómo usa Google la información de las apps que utilizan sus servicios</a> y la <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad de Google</a>.</p>
+<h2>Cambiar tu permiso</h2>
+<ul>
+<li>En el Espacio Económico Europeo, el Reino Unido y Suiza aparece un formulario de consentimiento antes de los anuncios. No se pide ningún anuncio hasta que respondes. Puedes cambiar o retirar tu respuesta en cualquier momento con el botón «Opciones de anuncios» del menú principal.</li>
+<li>Puedes desactivar el permiso de rastreo de Apple en Ajustes, Privacidad y seguridad, Rastreo.</li>
+</ul>
+<p>Si no das permiso, pueden aparecer anuncios igualmente, pero tu identificador de publicidad no se comparte.</p>
+<h2>Conservación y eliminación</h2>
+<p>El desarrollador no tiene ningún dato tuyo, así que ahí no hay nada que eliminar. <a href="https://policies.google.com/technologies/retention?hl=es">La página de conservación de Google</a> explica cuánto tiempo guarda Google la información que recibe y cómo se elimina.</p>
+<h2>Niños</h2>
+<p>El juego no está dirigido a menores de 13 años. Los anuncios se limitan a contenido apto para todas las edades.</p>
+<h2>Tus derechos</h2>
+<p>Según la ley del lugar donde vives, puedes tener derecho a ver, corregir o eliminar tu información y a oponerte a su uso. Escribe a la dirección de abajo o acude a la autoridad de protección de datos de tu país.</p>
+<h2>Contacto</h2>
+<p>Desarrollador: Harun Aras</p>
+<p>Correo: <a href="mailto:harun@doda.org.tr">harun@doda.org.tr</a></p>
+<p>Si escribes, tu dirección de correo y tu mensaje solo se usan para responderte.</p>
+<h2>Cambios</h2>
+<p>Si esta página cambia, el texto nuevo y su fecha aparecerán aquí.</p>
+<p class="tarih">Última actualización: <time datetime="2026-12-25">25 de diciembre de 2026</time></p>
+</article>
+
+<article lang="ja">
+<h1>プライバシー</h1>
+<p>このページでは、iPhone・iPad版「İlmek」がどのような情報を集め、何のために使うかを説明します。</p>
+<h2>要点</h2>
+<ul>
+<li>アカウントはありません。開発者に利用者の情報は届きません。開発者が見られるのは、広告の表示回数や収入などをまとめたレポートだけです。</li>
+<li>ゲームは無料で、広告の収入で運営しています。広告はGoogleが表示し、そのために端末から一部の情報を受け取ります。</li>
+<li>許可しなくても、ゲームは同じように遊べます。</li>
+</ul>
+<h2>端末に残る情報</h2>
+<p>記録、最後に選んだ都市と言語、飛行の回数、広告についての回答は、端末の中に保存されます。開発者には送信されません。アプリを削除すると、これらも消えます。</p>
+<h2>キリムの画像</h2>
+<p>「キリムをシェア」をタップすると、画像は端末の中で作られ、自分で選んだ相手やアプリにだけ送られます。「写真」に保存するときは、画像を追加する許可だけを求めます。ゲームが写真を見ることはできません。</p>
+<h2>広告とGoogle</h2>
+<p>広告はGoogle AdMobで表示します。最初の飛行のあと、Googleは次の情報を受け取ることがあります。</p>
+<ul>
+<li>端末の識別子。Appleの広告識別子（IDFA）は、Appleのトラッキングの確認で許可した場合にだけ共有されます。</li>
+<li>IPアドレスと、そこから推定されるおおよその位置。</li>
+<li>表示された広告と、広告に対する操作。</li>
+<li>アプリの起動などの利用状況。</li>
+<li>クラッシュ、動作速度などの診断情報。</li>
+</ul>
+<p>これらの情報は、広告の表示、同じ広告の表示回数の制限、広告の効果の測定、不正の防止、広告の仕組みの改善に使われます。許可した場合は、興味に合いそうな広告を選ぶためにも使われます。Googleは情報を広告パートナーと共有し、ほかの国で処理することがあります。Googleとパートナーは、少なくともこのページの説明と同じ水準で情報を保護する必要があります。</p>
+<p>詳しくは、<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleのサービスを使用するアプリから収集した情報のGoogleによる使用</a>と<a href="https://policies.google.com/privacy?hl=ja">Googleプライバシーポリシー</a>をご覧ください。</p>
+<h2>許可を変更する</h2>
+<ul>
+<li>欧州経済領域、英国、スイスでは、広告の前に同意フォームが表示されます。回答するまで広告は読み込まれません。回答は、メインメニューの「広告の設定」からいつでも変更、撤回できます。</li>
+<li>Appleのトラッキングの許可は、「設定」の「プライバシーとセキュリティ」、「トラッキング」でオフにできます。</li>
+</ul>
+<p>許可しない場合も広告が表示されることがありますが、広告識別子は共有されません。</p>
+<h2>保存と削除</h2>
+<p>開発者は利用者の情報を持っていないため、開発者の側に削除するものはありません。Googleが受け取った情報の保存期間と削除については、<a href="https://policies.google.com/technologies/retention?hl=ja">Googleのデータ保持のページ</a>をご覧ください。</p>
+<h2>お子さま</h2>
+<p>このゲームは13歳未満のお子さまを対象としていません。広告は、すべての年齢に適した内容に限っています。</p>
+<h2>利用者の権利</h2>
+<p>お住まいの地域の法律により、自分の情報の確認、訂正、削除を求める権利や、利用に異議を申し立てる権利があります。下の連絡先にご連絡いただくか、お住まいの国のデータ保護機関にご相談ください。</p>
+<h2>お問い合わせ</h2>
+<p>開発者：Harun Aras</p>
+<p>メール：<a href="mailto:harun@doda.org.tr">harun@doda.org.tr</a></p>
+<p>いただいたメールアドレスと内容は、返信のためだけに使います。</p>
+<h2>変更</h2>
+<p>このページを変更した場合は、新しい内容と日付をここに載せます。</p>
+<p class="tarih">最終更新日：<time datetime="2026-12-25">2026年12月25日</time></p>
+</article>
+
+<script>
+const ADLAR = {"tr": ["Türkçe", "Dil", "Gizlilik"], "en": ["English", "Language", "Privacy"], "de": ["Deutsch", "Sprache", "Datenschutz"], "fr": ["Français", "Langue", "Confidentialité"], "es": ["Español", "Idioma", "Privacidad"], "ja": ["日本語", "言語", "プライバシー"]};
+const sec = document.getElementById('dil');
+function goster(k) {
+  for (const a of document.querySelectorAll('article')) a.classList.toggle('on', a.lang === k);
+  document.documentElement.lang = k; document.title = 'İlmek: ' + ADLAR[k][2]; sec.value = k; sec.setAttribute('aria-label', ADLAR[k][1]);
+}
+const bul = l => l.map(x => x.toLowerCase().split('-')[0]).find(x => ADLAR[x]);
+const oku = () => bul([location.hash.slice(1), ...navigator.languages]) || 'en';
+for (const k in ADLAR) sec.add(new Option(ADLAR[k][0], k));
+sec.onchange = () => { history.replaceState(null, '', '#' + sec.value); goster(sec.value); scrollTo(0, 0); };
+addEventListener('hashchange', () => goster(oku()));
+document.documentElement.classList.add('js'); sec.hidden = false; goster(oku());
+</script>
+</body>
+</html>
