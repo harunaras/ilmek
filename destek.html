@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>İlmek: Destek</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#35201a">
+<!-- İlmek destek sayfası. https://harunaras.github.io/ilmek/destek.html adresindeki kopyayla aynıdır; biri değişirse öbürü de güncellenir.
+     Dil adresin sonundan gelir (destek.html#de), yoksa tarayıcının dili seçilir. -->
+<style>
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-display:swap;src:url(fonts/alegreya-sans-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-display:swap;src:url(fonts/alegreya-sans-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alegreya Sans';font-weight:700;font-display:swap;src:url(fonts/alegreya-sans-700-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya Sans';font-weight:700;font-display:swap;src:url(fonts/alegreya-sans-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Handjet';font-weight:400 600;font-display:swap;src:url(fonts/handjet-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Handjet';font-weight:400 600;font-display:swap;src:url(fonts/handjet-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{background:#35201a;-webkit-text-size-adjust:100%}
+body{font:400 19px/1.55 'Alegreya Sans',system-ui,sans-serif;color:#efe2c6;padding-bottom:max(48px,env(safe-area-inset-bottom))}
+.bant{height:42px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 7' shape-rendering='crispEdges'%3E%3Cpath fill='%2335201a' d='M0 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M1 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M2 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M3 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M4 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M5 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M6 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M7 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M8 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M9 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M10 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M11 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M12 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M13 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M14 0h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M15 0h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M0 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M1 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M2 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M3 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M4 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M5 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M6 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M7 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M8 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M9 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M10 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M11 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M12 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M13 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M14 1h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M15 1h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M0 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M1 2h1v1h-1z'/%3E%3Cpath fill='%2323417c' d='M2 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M3 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M4 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M5 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M6 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M7 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M8 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M9 2h1v1h-1z'/%3E%3Cpath fill='%2323417c' d='M10 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M11 2h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M12 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M13 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M14 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M15 2h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M0 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M1 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M2 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M3 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M4 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M5 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M6 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M7 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M8 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M9 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M10 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M11 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M12 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M13 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M14 3h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M15 3h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M0 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M1 4h1v1h-1z'/%3E%3Cpath fill='%2323417c' d='M2 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M3 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M4 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M5 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M6 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M7 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M8 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M9 4h1v1h-1z'/%3E%3Cpath fill='%2323417c' d='M10 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M11 4h1v1h-1z'/%3E%3Cpath fill='%23efe2c6' d='M12 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M13 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M14 4h1v1h-1z'/%3E%3Cpath fill='%23b02a20' d='M15 4h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M0 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M1 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M2 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M3 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M4 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M5 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M6 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M7 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M8 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M9 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M10 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M11 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M12 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M13 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M14 5h1v1h-1z'/%3E%3Cpath fill='%23e2a12c' d='M15 5h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M0 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M1 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M2 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M3 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M4 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M5 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M6 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M7 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M8 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M9 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M10 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M11 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M12 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M13 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M14 6h1v1h-1z'/%3E%3Cpath fill='%2335201a' d='M15 6h1v1h-1z'/%3E%3C/svg%3E") 50% 0/96px 42px repeat-x;image-rendering:pixelated}
+.ust{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:44rem;margin:0 auto;padding:20px 24px 0}
+.ust b{font:600 26px/1 'Handjet','Alegreya Sans',system-ui,sans-serif;letter-spacing:.02em}
+select{font:700 17px 'Alegreya Sans',system-ui,sans-serif;min-height:44px;padding:0 12px;color:#efe2c6;background:#4b3027;border:0;border-radius:0}
+select:focus-visible,a:focus-visible{outline:3px solid #e2a12c;outline-offset:3px}
+article{max-width:44rem;margin:0 auto;padding:8px 24px 0}
+html:not(.js) article+article{margin-top:64px}
+.js article:not(.on){display:none}
+h1{font:600 clamp(42px,11vw,60px)/1.05 'Handjet','Alegreya Sans',system-ui,sans-serif;margin:20px 0 14px;overflow-wrap:anywhere}
+h2{font-size:23px;line-height:1.25;font-weight:700;color:#ffd88a;margin:34px 0 8px;text-wrap:balance}
+p+p,ul+p,p+ul{margin-top:12px}
+ul{padding-left:22px}li+li{margin-top:6px}li::marker{content:"■  ";color:#d2584c;font-size:.6em}
+a{color:#ffd88a;text-underline-offset:3px;overflow-wrap:anywhere}
+.tarih{margin-top:34px;color:#cdbd9c}
+article:lang(ja){line-height:1.8;font-size:17px;line-break:strict}article:lang(ja) h1{font-size:clamp(34px,9vw,48px);line-height:1.2}article:lang(ja) h2{font-size:20px}
+.posta{display:inline-block;margin:18px 0 22px;padding:13px 20px;background:#a3281f;color:#fff3d8;font-weight:700;font-size:21px;line-height:1.3;text-decoration:none}
+.posta:hover{background:#b8332a}
+</style>
+</head>
+<body>
+<div class="bant"></div>
+<div class="ust"><b lang="tr">İlmek</b><select id="dil" hidden></select></div>
+
+<article lang="tr">
+<h1>Destek</h1>
+<p>İlmek oyununda bir sorunla karşılaştıysan ya da bir önerin varsa yaz.</p>
+<a class="posta" href="mailto:harun@doda.org.tr?subject=%C4%B0lmek">harun@doda.org.tr</a>
+<p>Sorun bildiriyorsan şunları da ekle:</p>
+<ul>
+<li>Aygıtının modeli ve iOS ya da iPadOS sürümü</li>
+<li>Ne yaptığın ve ne olduğu</li>
+<li>Varsa ekran görüntüsü</li>
+</ul>
+<h2>Nasıl oynanır?</h2>
+<p>Yön vermek için parmağını sürükle, hızlanmak için “Rüzgâr” düğmesini basılı tut. Topladığın her yumak kilimine dokunur. Kilimin bittiğinde uçuş da biter.</p>
+<h2>Çarpınca kilimim sökülüyor, bunu kapatabilir miyim?</h2>
+<p>Evet. Ana menüde “Serbest uçuş” düğmesine dokun. Orada çarpmak kilimi sökmez, rekor da tutulmaz.</p>
+<h2>Ses gelmiyor</h2>
+<p>Aygıtın sessiz modda olmasın; sessiz modda oyun da susar. Uçuş sırasında sağ üstteki hoparlör düğmesine de bak.</p>
+<h2>Kilim görseli Fotoğraflar’a kaydedilmiyor</h2>
+<p>Ayarlar, Gizlilik ve Güvenlik, Fotoğraflar bölümünde İlmek’in fotoğraf eklemesine izin ver. Sonra sonuç ekranında “Kilimi paylaş” düğmesine yeniden dokun.</p>
+<h2>“Reklam izle, kilimini geri al” düğmesi neden çıkmıyor?</h2>
+<p>Düğme, kilimin çözüldüğü için uçuş bittiğinde çıkar ve her uçuşta bir kez kullanılabilir. İlk uçuşunda reklam yoktur. İnternet bağlantın yoksa ya da o an hazır bir reklam yoksa düğme görünmez.</p>
+<h2>Reklamları kaldırabilir miyim?</h2>
+<p>Hayır. Oyun ücretsizdir ve geliri reklamdan gelir; satın alınacak reklamsız bir sürümü yok. Uçarken araya reklam girmez. Uygunsuz bir reklam görürsen ekran görüntüsünü yukarıdaki adrese gönder.</p>
+<h2>İnternet olmadan oynanır mı?</h2>
+<p>Evet. Bağlantı yalnız reklamlar için gerekir.</p>
+<h2>Rekorlarım nerede saklanır?</h2>
+<p>Yalnız aygıtında. Uygulamayı silersen rekorların da silinir. Aygıtların arasında eşitlenmez.</p>
+<h2>Oyunun dilini nasıl değiştiririm?</h2>
+<p>Ana menünün sağ üstündeki listeden seç.</p>
+<h2>Oyun açılmıyor ya da görüntü gelmiyor</h2>
+<p>Uygulamayı kapatıp yeniden aç. Düzelmezse aygıtını yeniden başlat. Oyun iOS 16 ya da iPadOS 16 ve sonrasını gerektirir. Yine açılmazsa yukarıdaki adrese yaz.</p>
+<h2>Gizlilik</h2>
+<p>Oyunun hangi bilgileri kullandığı <a href="gizlilik.html#tr">gizlilik sayfasında</a> yazar. Yazarsan e-posta adresin ve mesajın yalnız sana yanıt vermek için kullanılır.</p>
+<p>Geliştirici: Harun Aras</p>
+<p class="tarih">Son güncelleme: <time datetime="2026-12-25">25 Aralık 2026</time></p>
+</article>
+
+<article lang="en">
+<h1>Support</h1>
+<p>If you have a problem with İlmek or an idea for it, write to us.</p>
+<a class="posta" href="mailto:harun@doda.org.tr?subject=%C4%B0lmek">harun@doda.org.tr</a>
+<p>If you are reporting a problem, please include:</p>
+<ul>
+<li>Your device model and its iOS or iPadOS version</li>
+<li>What you did and what happened</li>
+<li>A screenshot, if you have one</li>
+</ul>
+<h2>How do I play?</h2>
+<p>Drag your finger to steer and hold the “Wind” button to go faster. Every ball of yarn you collect is woven into your kilim. The flight ends when no kilim is left.</p>
+<h2>My kilim unravels when I crash. Can I turn that off?</h2>
+<p>Yes. Tap “Free flight” in the main menu. Crashing does not unravel the kilim there, and records are not kept.</p>
+<h2>There is no sound</h2>
+<p>Check that your device is not in silent mode, because silent mode mutes the game too. During a flight, also check the speaker button at the top right.</p>
+<h2>The kilim picture is not saved to Photos</h2>
+<p>In Settings, Privacy &amp; Security, Photos, allow İlmek to add photos. Then tap “Share the kilim” on the result screen again.</p>
+<h2>Why is there no “Watch an ad, get your kilim back” button?</h2>
+<p>The button appears when a flight ends because your kilim unravelled, and it can be used once per flight. There are no ads on your first flight. The button is also hidden when you are offline or when no ad is ready.</p>
+<h2>Can I remove the ads?</h2>
+<p>No. The game is free and earns money from ads, and there is no ad-free version to buy. No ad interrupts a flight. If you see an inappropriate ad, send a screenshot to the address above.</p>
+<h2>Can I play offline?</h2>
+<p>Yes. A connection is needed only for ads.</p>
+<h2>Where are my records kept?</h2>
+<p>Only on your device. If you delete the app, your records are deleted too. They are not synced between devices.</p>
+<h2>How do I change the language?</h2>
+<p>Choose it from the list at the top right of the main menu.</p>
+<h2>The game does not open or shows no picture</h2>
+<p>Close the app and open it again. If that does not help, restart your device. The game needs iOS 16 or iPadOS 16 or later. If it still does not open, write to the address above.</p>
+<h2>Privacy</h2>
+<p>The <a href="gizlilik.html#en">privacy page</a> explains what information the game uses. If you write, your email address and message are used only to reply to you.</p>
+<p>Developer: Harun Aras</p>
+<p class="tarih">Last updated: <time datetime="2026-12-25">25 December 2026</time></p>
+</article>
+
+<article lang="de">
+<h1>Hilfe</h1>
+<p>Wenn du ein Problem mit İlmek oder eine Idee dazu hast, schreib uns.</p>
+<a class="posta" href="mailto:harun@doda.org.tr?subject=%C4%B0lmek">harun@doda.org.tr</a>
+<p>Wenn du ein Problem meldest, gib bitte Folgendes an:</p>
+<ul>
+<li>Das Modell deines Geräts und die Version von iOS oder iPadOS</li>
+<li>Was du gemacht hast und was passiert ist</li>
+<li>Ein Bildschirmfoto, falls vorhanden</li>
+</ul>
+<h2>Wie wird gespielt?</h2>
+<p>Zieh mit dem Finger, um zu lenken, und halte die Taste „Wind“ gedrückt, um schneller zu fliegen. Jedes Wollknäuel, das du sammelst, wird in deinen Kelim gewebt. Der Flug endet, wenn vom Kelim nichts mehr übrig ist.</p>
+<h2>Mein Kelim löst sich beim Aufprall auf. Kann ich das ausschalten?</h2>
+<p>Ja. Tippe im Hauptmenü auf „Freier Flug“. Dort löst ein Aufprall den Kelim nicht auf, und es werden keine Rekorde gespeichert.</p>
+<h2>Es ist kein Ton zu hören</h2>
+<p>Prüfe, ob dein Gerät stummgeschaltet ist, denn dann ist auch das Spiel stumm. Sieh während des Flugs auch nach der Lautsprechertaste oben rechts.</p>
+<h2>Das Kelim-Bild wird nicht in Fotos gesichert</h2>
+<p>Erlaube İlmek in den Einstellungen unter Datenschutz &amp; Sicherheit, Fotos, Bilder hinzuzufügen. Tippe dann auf dem Ergebnisbildschirm noch einmal auf „Kelim teilen“.</p>
+<h2>Warum fehlt die Taste „Werbung ansehen, Kelim zurückholen“?</h2>
+<p>Die Taste erscheint, wenn ein Flug endet, weil sich dein Kelim aufgelöst hat. Du kannst sie einmal pro Flug nutzen. Beim ersten Flug gibt es keine Werbung. Ohne Internetverbindung oder wenn gerade keine Werbung bereitsteht, bleibt die Taste ausgeblendet.</p>
+<h2>Kann ich die Werbung entfernen?</h2>
+<p>Nein. Das Spiel ist kostenlos und finanziert sich durch Werbung. Eine werbefreie Version gibt es nicht zu kaufen. Während eines Flugs unterbricht dich keine Werbung. Wenn du eine unpassende Anzeige siehst, schick ein Bildschirmfoto an die Adresse oben.</p>
+<h2>Kann ich ohne Internet spielen?</h2>
+<p>Ja. Eine Verbindung wird nur für die Werbung gebraucht.</p>
+<h2>Wo werden meine Rekorde gespeichert?</h2>
+<p>Nur auf deinem Gerät. Wenn du die App löschst, werden auch deine Rekorde gelöscht. Zwischen Geräten werden sie nicht abgeglichen.</p>
+<h2>Wie ändere ich die Sprache?</h2>
+<p>Wähle sie in der Liste oben rechts im Hauptmenü.</p>
+<h2>Das Spiel startet nicht oder zeigt kein Bild</h2>
+<p>Schließe die App und öffne sie erneut. Hilft das nicht, starte dein Gerät neu. Das Spiel braucht iOS 16 oder iPadOS 16 oder neuer. Wenn es dann immer noch nicht startet, schreib an die Adresse oben.</p>
+<h2>Datenschutz</h2>
+<p>Welche Daten das Spiel verwendet, steht auf der <a href="gizlilik.html#de">Datenschutzseite</a>. Wenn du schreibst, werden deine E-Mail-Adresse und deine Nachricht nur verwendet, um dir zu antworten.</p>
+<p>Entwickler: Harun Aras</p>
+<p class="tarih">Zuletzt geändert: <time datetime="2026-12-25">25. Dezember 2026</time></p>
+</article>
+
+<article lang="fr">
+<h1>Aide</h1>
+<p>Si tu as un problème avec İlmek ou une idée à proposer, écris-nous.</p>
+<a class="posta" href="mailto:harun@doda.org.tr?subject=%C4%B0lmek">harun@doda.org.tr</a>
+<p>Pour signaler un problème, indique aussi :</p>
+<ul>
+<li>Le modèle de ton appareil et sa version d’iOS ou d’iPadOS</li>
+<li>Ce que tu as fait et ce qui s’est passé</li>
+<li>Une capture d’écran, si tu en as une</li>
+</ul>
+<h2>Comment jouer ?</h2>
+<p>Glisse le doigt pour te diriger et maintiens le bouton « Vent » pour aller plus vite. Chaque pelote ramassée est tissée dans ton kilim. Le vol se termine quand il ne reste plus rien du kilim.</p>
+<h2>Mon kilim se défait à chaque choc. Puis-je l’éviter ?</h2>
+<p>Oui. Touche « Vol libre » dans le menu principal. Les chocs n’y défont pas le kilim et les records ne sont pas enregistrés.</p>
+<h2>Il n’y a pas de son</h2>
+<p>Vérifie que ton appareil n’est pas en mode silencieux, car ce mode coupe aussi le son du jeu. Pendant un vol, regarde aussi le bouton haut-parleur en haut à droite.</p>
+<h2>L’image du kilim ne s’enregistre pas dans Photos</h2>
+<p>Dans Réglages, Confidentialité et sécurité, Photos, autorise İlmek à ajouter des photos. Touche ensuite de nouveau « Partager le kilim » sur l’écran de résultat.</p>
+<h2>Pourquoi le bouton « Voir une pub, récupérer le kilim » n’apparaît-il pas ?</h2>
+<p>Le bouton apparaît quand un vol se termine parce que ton kilim s’est défait, et il sert une fois par vol. Il n’y a pas de publicité au premier vol. Le bouton reste aussi masqué sans connexion ou quand aucune publicité n’est prête.</p>
+<h2>Puis-je supprimer les publicités ?</h2>
+<p>Non. Le jeu est gratuit et financé par la publicité ; il n’existe pas de version sans publicité à acheter. Aucune publicité n’interrompt un vol. Si tu vois une publicité inappropriée, envoie une capture d’écran à l’adresse ci-dessus.</p>
+<h2>Puis-je jouer sans connexion ?</h2>
+<p>Oui. La connexion ne sert qu’aux publicités.</p>
+<h2>Où sont conservés mes records ?</h2>
+<p>Uniquement sur ton appareil. Si tu supprimes l’app, tes records sont supprimés aussi. Ils ne sont pas synchronisés entre appareils.</p>
+<h2>Comment changer la langue ?</h2>
+<p>Choisis-la dans la liste en haut à droite du menu principal.</p>
+<h2>Le jeu ne s’ouvre pas ou n’affiche rien</h2>
+<p>Ferme l’app et rouvre-la. Si cela ne suffit pas, redémarre ton appareil. Le jeu demande iOS 16 ou iPadOS 16 au minimum. S’il ne s’ouvre toujours pas, écris à l’adresse ci-dessus.</p>
+<h2>Confidentialité</h2>
+<p>La <a href="gizlilik.html#fr">page de confidentialité</a> explique quelles informations le jeu utilise. Si tu écris, ton adresse e-mail et ton message servent uniquement à te répondre.</p>
+<p>Développeur : Harun Aras</p>
+<p class="tarih">Dernière mise à jour : <time datetime="2026-12-25">25 décembre 2026</time></p>
+</article>
+
+<article lang="es">
+<h1>Ayuda</h1>
+<p>Si tienes un problema con İlmek o una idea para el juego, escríbenos.</p>
+<a class="posta" href="mailto:harun@doda.org.tr?subject=%C4%B0lmek">harun@doda.org.tr</a>
+<p>Si quieres informar de un problema, incluye también:</p>
+<ul>
+<li>El modelo de tu dispositivo y su versión de iOS o iPadOS</li>
+<li>Qué hiciste y qué pasó</li>
+<li>Una captura de pantalla, si la tienes</li>
+</ul>
+<h2>¿Cómo se juega?</h2>
+<p>Desliza el dedo para dirigir el vuelo y mantén pulsado el botón «Viento» para ir más rápido. Cada ovillo que recoges se teje en tu kilim. El vuelo termina cuando ya no queda kilim.</p>
+<h2>Mi kilim se deshace cuando choco. ¿Puedo evitarlo?</h2>
+<p>Sí. Toca «Vuelo libre» en el menú principal. Ahí los choques no deshacen el kilim y no se guardan récords.</p>
+<h2>No se oye nada</h2>
+<p>Comprueba que tu dispositivo no esté en modo silencio, porque ese modo también silencia el juego. Durante el vuelo, mira también el botón del altavoz, arriba a la derecha.</p>
+<h2>La imagen del kilim no se guarda en Fotos</h2>
+<p>En Ajustes, Privacidad y seguridad, Fotos, permite que İlmek añada fotos. Después vuelve a tocar «Compartir el kilim» en la pantalla de resultados.</p>
+<h2>¿Por qué no aparece el botón «Ver un anuncio, recuperar el kilim»?</h2>
+<p>El botón aparece cuando un vuelo termina porque tu kilim se deshizo, y se puede usar una vez por vuelo. En el primer vuelo no hay anuncios. Tampoco aparece si no hay conexión o si no hay ningún anuncio listo.</p>
+<h2>¿Puedo quitar los anuncios?</h2>
+<p>No. El juego es gratis y se financia con anuncios; no hay una versión sin anuncios a la venta. Ningún anuncio interrumpe un vuelo. Si ves un anuncio inapropiado, envía una captura de pantalla a la dirección de arriba.</p>
+<h2>¿Puedo jugar sin conexión?</h2>
+<p>Sí. La conexión solo hace falta para los anuncios.</p>
+<h2>¿Dónde se guardan mis récords?</h2>
+<p>Solo en tu dispositivo. Si eliminas la app, también se eliminan tus récords. No se sincronizan entre dispositivos.</p>
+<h2>¿Cómo cambio el idioma?</h2>
+<p>Elígelo en la lista de arriba a la derecha del menú principal.</p>
+<h2>El juego no se abre o no muestra la imagen</h2>
+<p>Cierra la app y vuelve a abrirla. Si no se arregla, reinicia el dispositivo. El juego necesita iOS 16 o iPadOS 16 o posterior. Si sigue sin abrirse, escribe a la dirección de arriba.</p>
+<h2>Privacidad</h2>
+<p>La <a href="gizlilik.html#es">página de privacidad</a> explica qué información usa el juego. Si escribes, tu dirección de correo y tu mensaje se usan solo para responderte.</p>
+<p>Desarrollador: Harun Aras</p>
+<p class="tarih">Última actualización: <time datetime="2026-12-25">25 de diciembre de 2026</time></p>
+</article>
+
+<article lang="ja">
+<h1>サポート</h1>
+<p>「İlmek」で困ったことやご意見がありましたら、メールでお知らせください。</p>
+<a class="posta" href="mailto:harun@doda.org.tr?subject=%C4%B0lmek">harun@doda.org.tr</a>
+<p>不具合のご連絡には、次の内容を添えてください。</p>
+<ul>
+<li>端末の機種と、iOSまたはiPadOSのバージョン</li>
+<li>何をしたときに、何が起きたか</li>
+<li>あればスクリーンショット</li>
+</ul>
+<h2>遊び方は？</h2>
+<p>指でなぞって方向を変え、「風」ボタンを押し続けると速く飛べます。集めた毛糸玉はキリムに織り込まれます。キリムがすべてほどけると、飛行は終わりです。</p>
+<h2>ぶつかってもキリムがほどけないようにできますか？</h2>
+<p>はい。メインメニューの「自由飛行」をタップしてください。ぶつかってもほどけません。記録は残りません。</p>
+<h2>音が出ません</h2>
+<p>端末が消音モードになっていないかご確認ください。消音モードではゲームの音も消えます。飛行中は、右上のスピーカーボタンもご確認ください。</p>
+<h2>キリムの画像を「写真」に保存できません</h2>
+<p>「設定」の「プライバシーとセキュリティ」、「写真」で、İlmekに写真の追加を許可してください。そのあと、結果画面の「キリムをシェア」をもう一度タップしてください。</p>
+<h2>「広告を見てキリムを取り戻す」ボタンが出ません</h2>
+<p>このボタンは、キリムがほどけて飛行が終わったときに表示され、1回の飛行につき1回使えます。初めての飛行では広告は出ません。インターネットにつながっていないときや、表示できる広告がないときも、ボタンは出ません。</p>
+<h2>広告を消せますか？</h2>
+<p>いいえ。このゲームは無料で、広告の収入で成り立っています。広告なし版の販売はありません。飛行の途中に広告が割り込むことはありません。不適切な広告を見つけたら、スクリーンショットを上のアドレスへお送りください。</p>
+<h2>オフラインで遊べますか？</h2>
+<p>はい。インターネット接続が必要なのは広告だけです。</p>
+<h2>記録はどこに保存されますか？</h2>
+<p>お使いの端末の中だけです。アプリを削除すると記録も消えます。ほかの端末とは同期されません。</p>
+<h2>言語を変えるには？</h2>
+<p>メインメニューの右上にある一覧から選んでください。</p>
+<h2>ゲームが開かない、画面が表示されない</h2>
+<p>アプリを閉じて、もう一度開いてください。直らないときは、端末を再起動してください。iOS 16またはiPadOS 16以降が必要です。それでも開かないときは、上のアドレスへご連絡ください。</p>
+<h2>プライバシー</h2>
+<p>ゲームが使う情報については、<a href="gizlilik.html#ja">プライバシーのページ</a>をご覧ください。いただいたメールアドレスと内容は、返信のためだけに使います。</p>
+<p>開発者：Harun Aras</p>
+<p class="tarih">最終更新日：<time datetime="2026-12-25">2026年12月25日</time></p>
+</article>
+
+<script>
+const ADLAR = {"tr": ["Türkçe", "Dil", "Destek"], "en": ["English", "Language", "Support"], "de": ["Deutsch", "Sprache", "Hilfe"], "fr": ["Français", "Langue", "Aide"], "es": ["Español", "Idioma", "Ayuda"], "ja": ["日本語", "言語", "サポート"]};
+const sec = document.getElementById('dil');
+function goster(k) {
+  for (const a of document.querySelectorAll('article')) a.classList.toggle('on', a.lang === k);
+  document.documentElement.lang = k; document.title = 'İlmek: ' + ADLAR[k][2]; sec.value = k; sec.setAttribute('aria-label', ADLAR[k][1]);
+}
+const bul = l => l.map(x => x.toLowerCase().split('-')[0]).find(x => ADLAR[x]);
+const oku = () => bul([location.hash.slice(1), ...navigator.languages]) || 'en';
+for (const k in ADLAR) sec.add(new Option(ADLAR[k][0], k));
+sec.onchange = () => { history.replaceState(null, '', '#' + sec.value); goster(sec.value); scrollTo(0, 0); };
+addEventListener('hashchange', () => goster(oku()));
+document.documentElement.classList.add('js'); sec.hidden = false; goster(oku());
+</script>
+</body>
+</html>
